@@ -1,0 +1,11 @@
+{
+    "name": "biblioteca/libros-crud",
+    "description": "Sistema CRUD de gestión de libros con login",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/App/"
+        }
+    },
+    "require": {}
+}
